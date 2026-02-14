@@ -1,10 +1,10 @@
 import React, { useState, useEffect } from "react"; // 1. أضفنا useEffect هنا
 import { Routes, Route, Navigate } from "react-router-dom";
 import { members as initialMembers, requests as initialRequests } from "./data/mockData";
-import Dashboard from "./Pages/Dashboard";
-import Members from "./Pages/Members";
-import Requests from "./Pages/Requests";
-import Login from "./Pages/Login"; 
+import Dashboard from "./pages/Dashboard";
+import Members from "./pages/Members";
+import Requests from "./pages/Requests";
+import Login from "./pages/Login"; 
 import "./App.css";
 
 export default function App() {

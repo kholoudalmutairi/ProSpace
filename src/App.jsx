@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react"; // 1. أضفنا useEffect هنا
+import React, { useState, useEffect } from "react"; 
 import { Routes, Route, Navigate } from "react-router-dom";
 import { members as initialMembers, requests as initialRequests } from "./data/mockData";
 import Dashboard from "./pages/Dashboard";
@@ -8,16 +8,15 @@ import Login from "./pages/Login";
 import "./App.css";
 
 export default function App() {
-  // 2. غيرنا القيم الأولية لتكون مصفوفات فارغة [] بدلاً من initialMembers و initialRequests
+
   const [members, setMembers] = useState([]);
   const [requests, setRequests] = useState([]);
 
-  // 3. هذا هو الجزء المطلوب في الصورة (مكان وضع الـ useEffect)
+ 
   useEffect(() => {
-    // محاكاة جلب البيانات عند تحميل المكون
     setMembers(initialMembers);
     setRequests(initialRequests);
-  }, []); // المصفوفة الفارغة تضمن تشغيله مرة واحدة فقط عند البداية
+  }, []); 
 
   const handleAccept = (request) => {
     const newMember = { ...request, status: "فعال" };
